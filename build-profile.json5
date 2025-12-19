@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/76009/.ohos/config/openharmony/default_MyApplication2_iVURuwsBzXbV8Eb8it83sRN9oBjYc6ZGpjEgXxwE-7Q=.cer",
+          "storePassword": "0000001BB74BB0445F5C63DECE6605EEC9BC9CC84C189EF4559323C1E23BBECE5F93B9B1D766D8AC4614B7",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B0401A7BF44607223A202851A7827FFC78B4C8BCDD98C01633F3D2BC249433E738010FD8083B743",
+          "profile": "C:/Users/76009/.ohos/config/openharmony/default_MyApplication2_iVURuwsBzXbV8Eb8it83sRN9oBjYc6ZGpjEgXxwE-7Q=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/76009/.ohos/config/openharmony/default_MyApplication2_iVURuwsBzXbV8Eb8it83sRN9oBjYc6ZGpjEgXxwE-7Q=.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        "compatibleSdkVersion": 12,
+        "runtimeOS": "OpenHarmony",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "这是一个简单的计算器应用。"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "计算器应用的主入口。"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "我的计算器"
+    }
+  ]
+}
